@@ -1,0 +1,27 @@
+# Папки виртуального окружения
+venv/
+env/
+.venv/
+
+# Кэш Python и байткод
+__pycache__/
+*.py[cod]
+*.class
+.pytest_cache/
+
+# Секреты и конфигурации окружения (СТРОГО НЕ КОММИТИТЬ)
+.env
+.env.local
+*.pem
+
+# Базы данных и логи
+*.sqlite3
+*.db
+logs/
+*.log
+trace_data/
+
+# IDE и OS файлы
+.vscode/
+.idea/
+.DS_Store
